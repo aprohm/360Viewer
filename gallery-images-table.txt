@@ -1,0 +1,102 @@
+PROCEDURAL ARCHITECTURE 360° VIEWER - MAIN GALLERY IMAGE TABLE
+================================================================================
+
+URL | Filename | Number | Name | Place | Date | Author/Source
+----|----------|--------|------|-------|------|---------------
+
+MITAKA (5 images)
+-----------------
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241011_112057_00_061.jpg | img_20241011_112057_00_061.jpg | 061 | Mitaka 061 | Mitaka | 2024-10-11 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241012_073713_00_069.jpg | img_20241012_073713_00_069.jpg | 069 | Mitaka 069 | Mitaka | 2024-10-12 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241013_020154_00_070.jpg | img_20241013_020154_00_070.jpg | 070 | Mitaka 070 | Mitaka | 2024-10-13 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241013_095702_00_071.jpg | img_20241013_095702_00_071.jpg | 071 | Mitaka 071 | Mitaka | 2024-10-13 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241011_200748_00_063.jpg | img_20241011_200748_00_063.jpg | 063 | Mitaka 063 | Mitaka | 2024-10-11 | [Not set]
+
+YORO (40 images)
+----------------
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241016_164339_00_091.jpg | img_20241016_164339_00_091.jpg | 091 | img_20241016_164339_00_091.jpg | Yoro | 2024-10-16 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241016_164542_00_092.jpg | img_20241016_164542_00_092.jpg | 092 | img_20241016_164542_00_092.jpg | Yoro | 2024-10-16 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_142609_00_098.jpg | img_20241017_142609_00_098.jpg | 098 | img_20241017_142609_00_098.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_142717_00_099.jpg | img_20241017_142717_00_099.jpg | 099 | img_20241017_142717_00_099.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_142939_00_101.jpg | img_20241017_142939_00_101.jpg | 101 | img_20241017_142939_00_101.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_143232_00_105.jpg | img_20241017_143232_00_105.jpg | 105 | img_20241017_143232_00_105.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_143310_00_106.jpg | img_20241017_143310_00_106.jpg | 106 | img_20241017_143310_00_106.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2025/02/img_20241017_143341_00_107.jpg | img_20241017_143341_00_107.jpg | 107 | img_20241017_143341_00_107.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_143415_00_108.jpg | img_20241017_143415_00_108.jpg | 108 | img_20241017_143415_00_108.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_143708_00_111.jpg | img_20241017_143708_00_111.jpg | 111 | img_20241017_143708_00_111.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151030_00_116.jpg | img_20241017_151030_00_116.jpg | 116 | img_20241017_151030_00_116.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151110_00_117.jpg | img_20241017_151110_00_117.jpg | 117 | img_20241017_151110_00_117.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151306_00_120.jpg | img_20241017_151306_00_120.jpg | 120 | img_20241017_151306_00_120.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151430_00_121.jpg | img_20241017_151430_00_121.jpg | 121 | img_20241017_151430_00_121.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151558_00_123.jpg | img_20241017_151558_00_123.jpg | 123 | img_20241017_151558_00_123.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151710_00_125.jpg | img_20241017_151710_00_125.jpg | 125 | img_20241017_151710_00_125.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_151936_00_126.jpg | img_20241017_151936_00_126.jpg | 126 | img_20241017_151936_00_126.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2025/02/img_20241017_151936_00_126.jpg | img_20241017_151936_00_126.jpg | 126 | img_20241017_151936_00_126.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152021_00_127.jpg | img_20241017_152021_00_127.jpg | 127 | img_20241017_152021_00_127.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152125_00_128.jpg | img_20241017_152125_00_128.jpg | 128 | img_20241017_152125_00_128.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152225_00_129.jpg | img_20241017_152225_00_129.jpg | 129 | img_20241017_152225_00_129.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152225_00_129-1.jpg | img_20241017_152225_00_129-1.jpg | 129-1 | img_20241017_152225_00_129-1.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152409_00_131.jpg | img_20241017_152409_00_131.jpg | 131 | img_20241017_152409_00_131.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152729_00_135.jpg | img_20241017_152729_00_135.jpg | 135 | img_20241017_152729_00_135.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152822_00_136.jpg | img_20241017_152822_00_136.jpg | 136 | img_20241017_152822_00_136.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_152943_00_137.jpg | img_20241017_152943_00_137.jpg | 137 | img_20241017_152943_00_137.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153105_00_138.jpg | img_20241017_153105_00_138.jpg | 138 | img_20241017_153105_00_138.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153220_00_139.jpg | img_20241017_153220_00_139.jpg | 139 | img_20241017_153220_00_139.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153428_00_141.jpg | img_20241017_153428_00_141.jpg | 141 | img_20241017_153428_00_141.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153534_00_142.jpg | img_20241017_153534_00_142.jpg | 142 | img_20241017_153534_00_142.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153731_00_143.jpg | img_20241017_153731_00_143.jpg | 143 | img_20241017_153731_00_143.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_153804_00_144.jpg | img_20241017_153804_00_144.jpg | 144 | img_20241017_153804_00_144.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_162039_00_181.jpg | img_20241017_162039_00_181.jpg | 181 | img_20241017_162039_00_181.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_162312_00_182.jpg | img_20241017_162312_00_182.jpg | 182 | img_20241017_162312_00_182.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_163343_00_185.jpg | img_20241017_163343_00_185.jpg | 185 | img_20241017_163343_00_185.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_163443_00_186.jpg | img_20241017_163443_00_186.jpg | 186 | img_20241017_163443_00_186.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_163523_00_187.jpg | img_20241017_163523_00_187.jpg | 187 | img_20241017_163523_00_187.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_163616_00_188.jpg | img_20241017_163616_00_188.jpg | 188 | img_20241017_163616_00_188.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241017_163709_00_189.jpg | img_20241017_163709_00_189.jpg | 189 | img_20241017_163709_00_189.jpg | Yoro | 2024-10-17 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241018_072838_00_193.jpg | img_20241018_072838_00_193.jpg | 193 | img_20241018_072838_00_193.jpg | Yoro | 2024-10-18 | [Not set]
+
+NAGI (23 images)
+----------------
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_145504_00_015.jpg | img_20241022_145504_00_015.jpg | 015 | img_20241022_145504_00_015.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_152443_00_026.jpg | img_20241022_152443_00_026.jpg | 026 | img_20241022_152443_00_026.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_152458_00_027.jpg | img_20241022_152458_00_027.jpg | 027 | img_20241022_152458_00_027.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_152647_00_028.jpg | img_20241022_152647_00_028.jpg | 028 | img_20241022_152647_00_028.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_152718_00_029.jpg | img_20241022_152718_00_029.jpg | 029 | img_20241022_152718_00_029.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153548_00_030.jpg | img_20241022_153548_00_030.jpg | 030 | img_20241022_153548_00_030.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153631_00_031.jpg | img_20241022_153631_00_031.jpg | 031 | img_20241022_153631_00_031.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153631_00_031-copy.jpg | img_20241022_153631_00_031-copy.jpg | 031-copy | img_20241022_153631_00_031-copy.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153709_00_032.jpg | img_20241022_153709_00_032.jpg | 032 | img_20241022_153709_00_032.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153823_00_033.jpg | img_20241022_153823_00_033.jpg | 033 | img_20241022_153823_00_033.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_153915_00_034.jpg | img_20241022_153915_00_034.jpg | 034 | img_20241022_153915_00_034.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155612_00_038.jpg | img_20241022_155612_00_038.jpg | 038 | img_20241022_155612_00_038.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155647_00_039.jpg | img_20241022_155647_00_039.jpg | 039 | img_20241022_155647_00_039.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155721_00_040.jpg | img_20241022_155721_00_040.jpg | 040 | img_20241022_155721_00_040.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155836_00_041.jpg | img_20241022_155836_00_041.jpg | 041 | img_20241022_155836_00_041.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155903_00_042.jpg | img_20241022_155903_00_042.jpg | 042 | img_20241022_155903_00_042.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_155925_00_043.jpg | img_20241022_155925_00_043.jpg | 043 | img_20241022_155925_00_043.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160147_00_044.jpg | img_20241022_160147_00_044.jpg | 044 | img_20241022_160147_00_044.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160209_00_045.jpg | img_20241022_160209_00_045.jpg | 045 | img_20241022_160209_00_045.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160238_00_046.jpg | img_20241022_160238_00_046.jpg | 046 | img_20241022_160238_00_046.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160310_00_047.jpg | img_20241022_160310_00_047.jpg | 047 | img_20241022_160310_00_047.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160342_00_048.jpg | img_20241022_160342_00_048.jpg | 048 | img_20241022_160342_00_048.jpg | Nagi | 2024-10-22 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241022_160402_00_049.jpg | img_20241022_160402_00_049.jpg | 049 | img_20241022_160402_00_049.jpg | Nagi | 2024-10-22 | [Not set]
+
+OSAKA (8 images)
+----------------
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241026_111413_00_006.jpg | img_20241026_111413_00_006.jpg | 006 | img_20241026_111413_00_006.jpg | Osaka | 2024-10-26 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241026_111658_00_007.jpg | img_20241026_111658_00_007.jpg | 007 | img_20241026_111658_00_007.jpg | Osaka | 2024-10-26 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2025/02/img_20241026_114128_00_009.jpg | img_20241026_114128_00_009.jpg | 009 | img_20241026_114128_00_009.jpg | Osaka | 2024-10-26 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2025/02/img_20241026_114128_00_0091.jpg | img_20241026_114128_00_0091.jpg | 0091 | img_20241026_114128_00_0091.jpg | Osaka | 2024-10-26 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241026_114532_00_011.jpg | img_20241026_114532_00_011.jpg | 011 | img_20241026_114532_00_011.jpg | Osaka | 2024-10-26 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241019_142006_00_216.jpg | img_20241019_142006_00_216.jpg | 216 | img_20241019_142006_00_216.jpg | Osaka | 2024-10-19 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241019_142152_00_219.jpg | img_20241019_142152_00_219.jpg | 219 | img_20241019_142152_00_219.jpg | Osaka | 2024-10-19 | [Not set]
+https://proceduresjournal.com/wp-content/uploads/2026/01/img_20241019_145142_00_221.jpg | img_20241019_145142_00_221.jpg | 221 | img_20241019_145142_00_221.jpg | Osaka | 2024-10-19 | [Not set]
+
+================================================================================
+TOTAL: 76 images
+Mitaka: 5 | Yoro: 40 | Nagi: 23 | Osaka: 8
+
+NOTE: Date values are extracted from the filename format (YYYYMMDD). 
+      Author/Source field is currently not set in the static gallery data.
+      These metadata fields can be edited via the "Edit Info" button in the gallery UI.
+================================================================================
